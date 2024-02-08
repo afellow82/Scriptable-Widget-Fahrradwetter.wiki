@@ -28,13 +28,6 @@ Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ fü
 `const gwtempg=6;`  
 `const gwtempr=3;`
 
-## Antwortsymbol
-
-Das große Symbol („Antwortsymbol“) hat folgende Zustände:  
-* Rotes Auto bzw. rote Bahn (Wenn mindestens ein Wert rot ist.)
-* Gelbes Fahrrad (Wenn kein Wert rot und mindestens ein Wert gelb ist.)
-* Grünes Fahrrad (Wenn kein Wert gelb oder rot ist.)
-
 ## Weitere zentral definierte Variablen
 
 * Zeitslots im wetterdatenarray
@@ -47,12 +40,6 @@ Das große Symbol („Antwortsymbol“) hat folgende Zustände:
 Es gibt ausschließlich den Parameter „Jens“, mit welchem der Benutzer auf „Jens“ umgestellt wird und sich damit die Zeitslots, die Wegstrecke sowie das Symbol verändern.
 
 Beim Standardbenutzer Eva wird ein Herz mit angezeigt.
-
-## Folgetagindikator
-
-Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit den Zeitslots an, dass der Zeitslot am heutigen Tag bereits vorbei ist. Wenn auch der vierte Zeitslot bereits am Folgetag liegt werden keine Folgetagindikatoren in der Tabelle angezeigt, sondern oben in der Kopfzeile neben dem Datum.
-
-Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widget daraus „0,1 l/m2“ gemacht.
 
 ## Logik (Ampel)
 
@@ -70,6 +57,19 @@ Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widg
     * Mindestens eine RW größer gleich 90%
     * mindestens eine Menge größer gleich 0,5 l/qm
     * Temp < 3°C
+
+## Antwortsymbol
+
+Das große Symbol („Antwortsymbol“) hat folgende Zustände:  
+* Rotes Auto bzw. rote Bahn (Wenn mindestens ein Wert rot ist.)
+* Gelbes Fahrrad (Wenn kein Wert rot und mindestens ein Wert gelb ist.)
+* Grünes Fahrrad (Wenn kein Wert gelb oder rot ist.)
+
+## Folgetagindikator
+
+Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit den Zeitslots an, dass der Zeitslot am heutigen Tag bereits vorbei ist. Wenn auch der vierte Zeitslot bereits am Folgetag liegt werden keine Folgetagindikatoren in der Tabelle angezeigt, sondern oben in der Kopfzeile neben dem Datum.
+
+Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widget daraus „0,1 l/m2“ gemacht.
 
 ## Array wetterdaten
 
