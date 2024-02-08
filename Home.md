@@ -37,20 +37,20 @@ Das große Symbol („Antwortsymbol“) hat folgende Zustände:
 
 ## Weitere zentral definierte Variablen
 
-* Zeiträume im wetterdatenarray
+* Zeitslots im wetterdatenarray
 * Schriftgröße in Tabelle
 * Symbol für Folgetagindikatoren
 * Farben für Text im Hell- und Dunkelmodus
 
 ## Parameter
 
-Es gibt ausschließlich den Parameter „Jens“, mit welchem der Benutzer auf „Jens“ umgestellt wird und sich damit die Zeiträume, die Wegstrecke sowie das Symbol verändern.
+Es gibt ausschließlich den Parameter „Jens“, mit welchem der Benutzer auf „Jens“ umgestellt wird und sich damit die Zeitslots, die Wegstrecke sowie das Symbol verändern.
 
 Beim Standardbenutzer Eva wird ein Herz mit angezeigt.
 
 ## Folgetagindikator
 
-Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit den Zeiträumen an, dass der Zeitraum am heutigen Tag bereits vorbei ist. Wenn auch der vierte Zeitraum bereits am Folgetag liegt werden keine Folgetagindikatoren in der Tabelle angezeigt, sondern oben in der Kopfzeile neben dem Datum.
+Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit den Zeitslots an, dass der Zeitslot am heutigen Tag bereits vorbei ist. Wenn auch der vierte Zeitslot bereits am Folgetag liegt werden keine Folgetagindikatoren in der Tabelle angezeigt, sondern oben in der Kopfzeile neben dem Datum.
 
 Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widget daraus „0,1 l/m2“ gemacht.
 
@@ -73,10 +73,10 @@ Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widg
 
 ## Array wetterdaten
 
-* [1] bis [10] für ersten Zeitraum reserviert
-* [11] bis [20] für zweiten Zeitraum reserviert usw.
-* Zusammengehörige Daten
-    * [1] Zeitraum als String (z. B. „07 – 08 Uhr“)
+* [1] bis [10] für ersten Zeitslot reserviert
+* [11] bis [20] für zweiten Zeitslot reserviert usw.
+* Zusammengehörige Daten erster Zeitslot (zweiter Zeitslot analog)
+    * [1] Zeitslot als String (z. B. „07 – 08 Uhr“)
     * [2] Regenwahrscheinlichkeit als Integer (z. B. „20“)
     * [3] Regenmenge als Fließkommazahl (z. B. „0.1“)
     * [4] Temperatur als Integer (z. B. „7“)
@@ -93,4 +93,4 @@ Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-A
 # Ideen weitere Ausbaustufen
 
 * Hintergrund mit leichtem Farbverlauf festlegen (Inhalt muss im Hell- und Dunkelmodus noch gut sichtbar sein!)
-* Umstellung „Regenmengen extrahieren“ auf Funktion, Eingabeparameter: Zeitraum (z. B. array[1]) und Zielfeld Regenmenge (z. B. array[3])
+* Umstellung „Regenmengen extrahieren“ auf Funktion, Eingabeparameter: Zeitslot (z. B. array[1]) und Zielfeld Regenmenge (z. B. array[3])
