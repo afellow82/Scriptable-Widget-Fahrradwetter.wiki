@@ -1,6 +1,8 @@
 # Widget "Fahrradwetter"
 Das iOS-Widget "Fahrradwetter" zeigt Regenwahrscheinlichkeit, Regenmenge und Temperatur in bestimmten Zeitslots (Hinfahrt zur Arbeit und Rückfahrt nach Hause) an. Dabei unterscheidet es zwischen den Nutzern "Eva" und "Jens" (gesteuert über Parameter). Je Benutzer sind spezifische Zeiten, Wegziele und Symbole hinterlegt.
+
 Eine Logik wertet mittels bestimmter konfigurierbarer Grenzwerte aus, ob das Fahren zur Arbeit empfohlen wird. Ein Symbol zeigt die Empfehlung direkt an.
+
 Wenn ein Zeitslot für einen Tag verstrichen ist, dann wertet das Widget bereits die Daten des Folgetages aus. An einem Indikatorsymbol erkennt man, ob sich die Werte noch auf den aktuellen Tag oder bereits auf den Folgetag beziehen.
 Im obersten Teil des Widgets werden die betrachtete Wegstrecke, das Tagesdatum, die Zeit des Datenabrufes und ggf. das Indikatorsymbol angezeigt.
 
