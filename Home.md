@@ -56,29 +56,35 @@ Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widg
 
 ## Logik (Ampel)
 
-•	Ampelsystem (Grenzwerte konfigurierbar)
-•	Zuerst Test auf Rot, dann auf Gelb, wenn nichts gefunden grün
-•	Grün:
-o	alle RW unter 50%
-o	alle Mengen 0 l/qm
-o	Temp > 6°C
-•	Gelb:
-o	mindestens eine RW größer gleich 50%
-o	jede Menge unter 0,5 l/qm
-o	3°C < Temp <= 6°C 
-•	Rot: 
-o	Mindestens eine RW größer gleich 90%
-o	mindestens eine Menge größer gleich 0,5 l/qm
-o	Temp < 3°C
-Array wetterdaten
-•	[1] bis [10] für ersten Zeitraum reserviert
-•	[11] bis [20] für zweiten Zeitraum reserviert usw.
-•	Zusammengehörige Daten
-o	[1] Zeitraum als String (z. B. „07 – 08 Uhr“)
-o	[2] Regenwahrscheinlichkeit als Integer (z. B. „20“)
-o	[3] Regenmenge als Fließkommazahl (z. B. „0.1“)
-o	[4] Temperatur als Integer (z. B. „7“)
-o	[5] bis [10] Reserve
+* Ampelsystem (Grenzwerte konfigurierbar)
+* Zuerst Test auf Rot, dann auf Gelb, wenn nichts gefunden grün
+* Grün:
+    * alle RW unter 50%
+    * alle Mengen 0 l/qm
+    * Temp > 6°C
+* Gelb:
+    * mindestens eine RW größer gleich 50%
+    * jede Menge unter 0,5 l/qm
+    * 3°C < Temp <= 6°C 
+* Rot: 
+    * Mindestens eine RW größer gleich 90%
+    * mindestens eine Menge größer gleich 0,5 l/qm
+    * Temp < 3°C
+
+## Array wetterdaten
+
+* [1] bis [10] für ersten Zeitraum reserviert
+* [11] bis [20] für zweiten Zeitraum reserviert usw.
+* Zusammengehörige Daten
+    * [1] Zeitraum als String (z. B. „07 – 08 Uhr“)
+    * [2] Regenwahrscheinlichkeit als Integer (z. B. „20“)
+    * [3] Regenmenge als Fließkommazahl (z. B. „0.1“)
+    * [4] Temperatur als Integer (z. B. „7“)
+    * [5] bis [10] Reserve
+
+## Auto-Update
+
+Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
 
 # Bekannte Einschränkungen / Bugs
 
