@@ -19,8 +19,7 @@ https://github.com/afellow82/Scriptable-Widget-Fahrradwetter
 
 ## Grenzwerte
 
-Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ für Grenzwert Regenwahrscheinlichkeit gelb) definiert werden. In Abhängigkeit von den Grenzwerten färben sich die normalerweise grünen, ausgelesenen Zahlenwerte gelb oder rot ein.
-
+Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ für Grenzwert Regenwahrscheinlichkeit gelb) definiert werden. In Abhängigkeit von den Grenzwerten färben sich die normalerweise grünen, ausgelesenen Zahlenwerte gelb oder rot ein.  
 `// Definition Grenzwerte für Ampelsystem`  
 `const gwrwg=50;`  
 `const gwrwr=90;`  
