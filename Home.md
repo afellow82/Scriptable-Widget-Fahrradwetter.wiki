@@ -30,12 +30,8 @@ Beim Standardbenutzer Eva wird ein Herz mit angezeigt.
 Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit den Zeiträumen an, dass der Zeitraum am heutigen Tag bereits vorbei ist. Wenn auch der vierte Zeitraum bereits am Folgetag liegt werden keine Folgetagindikatoren in der Tabelle angezeigt, sondern oben in der Kopfzeile neben dem Datum.
 
 Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widget daraus „0,1 l/m2“ gemacht.
-# Ideen weitere Ausbaustufen
-•	Hintergrund mit leichtem Farbverlauf festlegen (Inhalt muss im Hell- und Dunkelmodus noch gut sichtbar sein!)
-•	Umstellung „Regenmengen extrahieren“ auf Funktion, Eingabeparameter: Zeitraum (z. B. array[1]) und Zielfeld Regenmenge (z. B. array[3])
-# Bekannte Einschränkungen / Bugs
-•	<Keine>
-Logik (Ampel)
+
+## Logik (Ampel)
 •	Ampelsystem (Grenzwerte konfigurierbar)
 •	Zuerst Test auf Rot, dann auf Gelb, wenn nichts gefunden grün
 •	Grün:
@@ -59,3 +55,10 @@ o	[2] Regenwahrscheinlichkeit als Integer (z. B. „20“)
 o	[3] Regenmenge als Fließkommazahl (z. B. „0.1“)
 o	[4] Temperatur als Integer (z. B. „7“)
 o	[5] bis [10] Reserve
+
+# Bekannte Einschränkungen / Bugs
+* <Keine>
+
+# Ideen weitere Ausbaustufen
+* Hintergrund mit leichtem Farbverlauf festlegen (Inhalt muss im Hell- und Dunkelmodus noch gut sichtbar sein!)
+* Umstellung „Regenmengen extrahieren“ auf Funktion, Eingabeparameter: Zeitraum (z. B. array[1]) und Zielfeld Regenmenge (z. B. array[3])
