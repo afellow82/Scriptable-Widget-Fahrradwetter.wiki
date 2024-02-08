@@ -93,4 +93,3 @@ Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-A
 # Ideen weitere Ausbaustufen
 
 * Hintergrund mit leichtem Farbverlauf festlegen (Inhalt muss im Hell- und Dunkelmodus noch gut sichtbar sein!)
-* Umstellung „Regenmengen extrahieren“ auf Funktion, Eingabeparameter: Zeitslot (z. B. array[1]) und Zielfeld Regenmenge (z. B. array[3])
