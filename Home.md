@@ -57,7 +57,7 @@ o	[4] Temperatur als Integer (z. B. „7“)
 o	[5] bis [10] Reserve
 
 # Bekannte Einschränkungen / Bugs
-* <Keine>
+* Keine
 
 # Ideen weitere Ausbaustufen
 * Hintergrund mit leichtem Farbverlauf festlegen (Inhalt muss im Hell- und Dunkelmodus noch gut sichtbar sein!)
