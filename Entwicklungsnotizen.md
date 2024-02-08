@@ -1,9 +1,9 @@
 # Ziele
-•	Widget beantwortet Frage „Kann man heute mit dem Fahrrad zur Arbeit fahren?“
-•	Antwort als Symbol: grünes Fahrrad, gelbes Fahrrad, rotes Auto
-•	Anzeige oben: Ort, Tagesdatum
-•	Anzeige unten (4 Zeilen):
-o	Zeitraum (z. B. „07 - 08 Uhr“)
+* Widget beantwortet Frage „Kann man heute mit dem Fahrrad zur Arbeit fahren?“
+* Antwort als Symbol: grünes Fahrrad, gelbes Fahrrad, rotes Auto
+* Anzeige oben: Ort, Tagesdatum
+* Anzeige unten (4 Zeilen):
+    * Zeitraum (z. B. „07 - 08 Uhr“)
 o	Regenwahrscheinlichkeit (z. B. „100%“)
 o	Regenmenge (z. B. „10,3 l/qm“)
 o	Temperatur (z. B. „6°C“)
