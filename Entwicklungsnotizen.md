@@ -20,8 +20,8 @@ o	Jens (Parameter): 7-8,8-9,16-17,17-18
 <img width="553" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Fahrradwetter/assets/76851912/5ae52e0b-4913-49d1-bd6d-6ffbc753841b">
 
 # Datenquellen
-•	Datenquelle für Wetterdaten: https://www.wetter.com/deutschland/stuttgart/vaihingen/DE0010287103.html
-•	Fester Text für „Stuttgart-Vaihingen“, Tagesdatum
-•	Zeiträume als String-Variablen
+* Datenquelle für Wetterdaten: https://www.wetter.com/deutschland/stuttgart/vaihingen/DE0010287103.html
+* Fester Text für „Stuttgart-Vaihingen“, Tagesdatum
+* Zeiträume als String-Variablen
 
 
