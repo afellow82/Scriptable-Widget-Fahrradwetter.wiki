@@ -28,21 +28,27 @@ Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ fü
 `const gwtempg=6;`  
 `const gwtempr=3;`
 
+## Antwortsymbol
 
 Das große Symbol („Antwortsymbol“) hat folgende Zustände:
-•	Rotes Auto bzw. rote Bahn (Wenn mindestens ein Wert rot ist.)
-•	Gelbes Fahrrad (Wenn kein Wert rot und mindestens ein Wert gelb ist.)
-•	Grünes Fahrrad (Wenn kein Wert gelb oder rot ist.)
+* Rotes Auto bzw. rote Bahn (Wenn mindestens ein Wert rot ist.)
+* Gelbes Fahrrad (Wenn kein Wert rot und mindestens ein Wert gelb ist.)
+* Grünes Fahrrad (Wenn kein Wert gelb oder rot ist.)
 
-Weitere zentral definierte Variablen:
-•	Zeiträume im wetterdatenarray
-•	Schriftgröße in Tabelle
-•	Symbol für Folgetagindikatoren
-•	Farben für Text im Hell- und Dunkelmodus
+## Weitere zentral definierte Variablen
 
-Es gibt ausschließlich den Parameter „Jens“, mit welchem der Benutzer auf „Jens“ umgestellt wird und sich damit die Zeiträume und Wegstrecke verändern.
+* Zeiträume im wetterdatenarray
+* Schriftgröße in Tabelle
+* Symbol für Folgetagindikatoren
+* Farben für Text im Hell- und Dunkelmodus
+
+## Parameter
+
+Es gibt ausschließlich den Parameter „Jens“, mit welchem der Benutzer auf „Jens“ umgestellt wird und sich damit die Zeiträume, die Wegstrecke sowie das Symbol verändern.
 
 Beim Standardbenutzer Eva wird ein Herz mit angezeigt.
+
+## Folgetagindikator
 
 Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit den Zeiträumen an, dass der Zeitraum am heutigen Tag bereits vorbei ist. Wenn auch der vierte Zeitraum bereits am Folgetag liegt werden keine Folgetagindikatoren in der Tabelle angezeigt, sondern oben in der Kopfzeile neben dem Datum.
 
