@@ -1,4 +1,5 @@
 # Widget "Fahrradwetter"
+
 Das iOS-Widget "Fahrradwetter" zeigt Regenwahrscheinlichkeit, Regenmenge und Temperatur in bestimmten Zeitslots (Hinfahrt zur Arbeit und Rückfahrt nach Hause) an. Dabei unterscheidet es zwischen den Nutzern "Eva" und "Jens" (gesteuert über Parameter). Je Benutzer sind spezifische Zeiten, Wegziele und Symbole (unterschiedliche Verkehrsmittel als Alternative zum Fahrrad) hinterlegt.
 
 Eine Logik wertet mittels bestimmter konfigurierbarer Grenzwerte aus, ob das Fahrradfahren zur Arbeit empfohlen wird. Ein Symbol zeigt die Empfehlung direkt an.
@@ -7,14 +8,17 @@ Wenn ein Zeitslot für einen Tag verstrichen ist, dann wertet das Widget bereits
 Im obersten Teil des Widgets werden die betrachtete Wegstrecke, das Tagesdatum, die Zeit des Datenabrufes und ggf. das Indikatorsymbol angezeigt.
 
 # Quellcode in GitHub-Repository
+
 https://github.com/afellow82/Scriptable-Widget-Fahrradwetter
 
 # Screenshots
+
 <img width="250" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Fahrradwetter/assets/76851912/f3e3ba11-ba16-49d9-98b8-a80d3990f5e9">
 
 # Handbuch
 
 ## Grenzwerte
+
 Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ für Grenzwert Regenwahrscheinlichkeit gelb) definiert werden.
 
 In Abhängigkeit von den Grenzwerten färben sich die ausgelesenen Zahlenwerte gelb oder rot ein.
@@ -39,6 +43,7 @@ Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit 
 Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widget daraus „0,1 l/m2“ gemacht.
 
 ## Logik (Ampel)
+
 •	Ampelsystem (Grenzwerte konfigurierbar)
 •	Zuerst Test auf Rot, dann auf Gelb, wenn nichts gefunden grün
 •	Grün:
@@ -64,8 +69,10 @@ o	[4] Temperatur als Integer (z. B. „7“)
 o	[5] bis [10] Reserve
 
 # Bekannte Einschränkungen / Bugs
+
 * Keine
 
 # Ideen weitere Ausbaustufen
+
 * Hintergrund mit leichtem Farbverlauf festlegen (Inhalt muss im Hell- und Dunkelmodus noch gut sichtbar sein!)
 * Umstellung „Regenmengen extrahieren“ auf Funktion, Eingabeparameter: Zeitraum (z. B. array[1]) und Zielfeld Regenmenge (z. B. array[3])
