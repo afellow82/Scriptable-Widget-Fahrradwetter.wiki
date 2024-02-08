@@ -30,7 +30,7 @@ Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ fü
 
 ## Antwortsymbol
 
-Das große Symbol („Antwortsymbol“) hat folgende Zustände:
+Das große Symbol („Antwortsymbol“) hat folgende Zustände:  
 * Rotes Auto bzw. rote Bahn (Wenn mindestens ein Wert rot ist.)
 * Gelbes Fahrrad (Wenn kein Wert rot und mindestens ein Wert gelb ist.)
 * Grünes Fahrrad (Wenn kein Wert gelb oder rot ist.)
