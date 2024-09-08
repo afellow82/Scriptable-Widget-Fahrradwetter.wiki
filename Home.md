@@ -91,6 +91,9 @@ https://www.wetter.com/deutschland/stuttgart/vaihingen/DE0010287103.html
 
 Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
 
+Auf einem aufrufenden Gerät müssen iOS, iPadOS oder macOS und die App "Sciptable" installliert sein. Es muss das Scipt "Fahrradwetter Updater.js" dorthin kopiert werden und mit dem gewünschten Parameter als Widget aufgerufen werden.
+<img width="321" alt="Bildschirmfoto 2024-09-08 um 20 51 03" src="https://github.com/user-attachments/assets/12980075-139a-4baf-a974-feba6cbe6197">
+
 # Bekannte Einschränkungen / Bugs
 
 * Keine
