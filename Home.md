@@ -94,6 +94,8 @@ Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-A
 Auf einem aufrufenden Gerät müssen iOS, iPadOS oder macOS und die App "Sciptable" installliert sein. Es muss das Scipt "Fahrradwetter Updater.js" dorthin kopiert werden und mit dem gewünschten Parameter als Widget aufgerufen werden.
 <img width="321" alt="Bildschirmfoto 2024-09-08 um 20 51 03" src="https://github.com/user-attachments/assets/12980075-139a-4baf-a974-feba6cbe6197">
 
+Das Scipt kopiert sich einmal täglich den Quellcode von https://github.com/afellow82/Scriptable-Widget-Fahrradwetter/blob/main/Fahrradwetter%20Auto%20Update.js. Dadurch können Änderungen durch Anpassung des zentralen Codes problemlos auf alle Geräte ausgerollt werden.
+
 # Bekannte Einschränkungen / Bugs
 
 * Keine
