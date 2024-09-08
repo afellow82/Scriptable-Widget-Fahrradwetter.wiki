@@ -1,6 +1,6 @@
 # Widget "Fahrradwetter"
 
-Das iOS-Widget "Fahrradwetter" zeigt Regenwahrscheinlichkeit, Regenmenge und Temperatur in bestimmten Zeitslots (Hinfahrt zur Arbeit und Rückfahrt nach Hause) an. Dabei unterscheidet es zwischen den Nutzern "Eva" und "Jens" (gesteuert über Parameter). Je Benutzer sind spezifische Zeiten, Wegziele und Symbole (unterschiedliche Verkehrsmittel als Alternative zum Fahrrad) hinterlegt.
+Das iOS-Widget "Fahrradwetter" zeigt Regenwahrscheinlichkeit, Regenmenge und Temperatur in bestimmten Zeitslots (Hinfahrt zur Arbeit und Rückfahrt nach Hause) an. Dabei unterscheidet es zwischen den Nutzern "Eva", "Jens" und "Tom" (gesteuert über Parameter). Je Benutzer sind spezifische Zeiten, Wegziele und Symbole (unterschiedliche Verkehrsmittel als Alternative zum Fahrrad) hinterlegt.
 
 Eine Logik wertet mittels bestimmter konfigurierbarer Grenzwerte aus, ob das Fahrradfahren zur Arbeit empfohlen wird. Ein Symbol zeigt die Empfehlung direkt an.
 
@@ -19,7 +19,7 @@ https://github.com/afellow82/Scriptable-Widget-Fahrradwetter
 
 ## Grenzwerte
 
-Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ für Grenzwert Regenwahrscheinlichkeit gelb) definiert werden. In Abhängigkeit von den Grenzwerten färben sich die normalerweise grünen, ausgelesenen Zahlenwerte gelb oder rot ein.  
+Die Grenzwerte für das Ampelsystem können als Variablen (z. B: "gwrwg" für Grenzwert Regenwahrscheinlichkeit gelb) definiert werden. In Abhängigkeit von den Grenzwerten färben sich die normalerweise grünen, ausgelesenen Zahlenwerte gelb oder rot ein.  
 `// Definition Grenzwerte für Ampelsystem`  
 `const gwrwg=50;`  
 `const gwrwr=90;`  
@@ -37,7 +37,7 @@ Die Grenzwerte für das Ampelsystem können als Variablen (z. B: „gwrwg“ fü
 
 ## Parameter
 
-Es gibt ausschließlich den Parameter „Jens“, mit welchem der Benutzer auf „Jens“ umgestellt wird und sich damit die Zeitslots, die Wegstrecke sowie das Symbol verändern.
+Es gibt die Parameter "Jens" und "Tom", mit welchen der Benutzer umgestellt wird und sich damit die Zeitslots, die Wegstrecke sowie das Symbol verändern.
 
 Beim Standardbenutzer Eva wird ein Herz mit angezeigt.
 
@@ -69,17 +69,17 @@ Das große Symbol („Antwortsymbol“) hat folgende Zustände:
 
 Die Folgetagindikatoren (Kalendersymbol) zeigen für die ersten drei Zeilen mit den Zeitslots an, dass der Zeitslot am heutigen Tag bereits vorbei ist. Wenn auch der vierte Zeitslot bereits am Folgetag liegt werden keine Folgetagindikatoren in der Tabelle angezeigt, sondern oben in der Kopfzeile neben dem Datum.
 
-Wenn auf der Webseite als Regenmenge „<0,1 l/m2“ angegeben ist, wird im Widget daraus „0,1 l/m2“ gemacht.
+Wenn auf der Webseite als Regenmenge "<0,1 l/m2" angegeben ist, wird im Widget daraus "0,1 l/m2" gemacht.
 
 ## Array wetterdaten
 
 * [1] bis [10] für ersten Zeitslot reserviert
 * [11] bis [20] für zweiten Zeitslot reserviert usw.
 * Zusammengehörige Daten erster Zeitslot (zweiter Zeitslot analog)
-    * [1] Zeitslot als String (z. B. „07 – 08 Uhr“)
-    * [2] Regenwahrscheinlichkeit als Integer (z. B. „20“)
-    * [3] Regenmenge als Fließkommazahl (z. B. „0.1“)
-    * [4] Temperatur als Integer (z. B. „7“)
+    * [1] Zeitslot als String (z. B. "07 – 08 Uhr")
+    * [2] Regenwahrscheinlichkeit als Integer (z. B. "20")
+    * [3] Regenmenge als Fließkommazahl (z. B. "0.1")
+    * [4] Temperatur als Integer (z. B. "7")
     * [5] bis [10] Reserve
 
 ## Auto-Update
