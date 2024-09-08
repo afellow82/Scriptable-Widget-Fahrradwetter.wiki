@@ -82,6 +82,11 @@ Wenn auf der Webseite als Regenmenge "<0,1 l/m2" angegeben ist, wird im Widget d
     * [4] Temperatur als Integer (z. B. "7")
     * [5] bis [10] Reserve
 
+## Datenquelle
+
+Als Datenquelle wird für alle Benutzer die folgende wetter.com Webseite vom Standort Stuttgart-Vaihingen ausgelesen.
+https://www.wetter.com/deutschland/stuttgart/vaihingen/DE0010287103.html
+
 ## Auto-Update
 
 Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
