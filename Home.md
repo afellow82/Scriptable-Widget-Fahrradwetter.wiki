@@ -61,7 +61,7 @@ Beim Standardbenutzer Eva wird ein Herz mit angezeigt.
 ## Antwortsymbol
 
 Das große Symbol („Antwortsymbol“) hat folgende Zustände:  
-* Rotes Auto bzw. rote Bahn (Wenn mindestens ein Wert rot ist.)
+* Rotes Auto, roter Fußgänger bzw. roter Bus (Wenn mindestens ein Wert rot ist.)
 * Gelbes Fahrrad (Wenn kein Wert rot und mindestens ein Wert gelb ist.)
 * Grünes Fahrrad (Wenn kein Wert gelb oder rot ist.)
 
