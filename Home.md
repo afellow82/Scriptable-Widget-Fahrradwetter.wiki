@@ -1,3 +1,4 @@
+# Beschreibung mit Version 2.0 veraltet
 # Widget "Fahrradwetter"
 
 Das iOS-Widget "Fahrradwetter" zeigt Regenwahrscheinlichkeit, Regenmenge und Temperatur in bestimmten Zeitslots (Hinfahrt zur Arbeit und Rückfahrt nach Hause) an. Dabei unterscheidet es zwischen den Nutzern "Eva", "Jens" und "Tom" (gesteuert über Parameter). Je Benutzer sind spezifische Zeiten, Wegziele und Symbole (unterschiedliche Verkehrsmittel als Alternative zum Fahrrad) hinterlegt.
